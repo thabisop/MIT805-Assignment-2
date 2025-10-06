@@ -1,0 +1,16 @@
+# Build output
+/target/
+# Eclipse metadata
+.classpath
+.project
+.settings/
+# OS junk
+.DS_Store
+Thumbs.db
+# Local configs/logs
+*.log
+# Big data / sample outputs (not source)
+/out/
+/figs/
+*.tsv
+*.csv
